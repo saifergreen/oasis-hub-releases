@@ -1,0 +1,171 @@
+﻿AVISO DE PRIVACIDADE DO OASIS HUB
+Versão de 28 de novembro de 2026.
+
+Resumo: o OASIS Hub e os apps dele não têm cadastro, anúncios nem medição de uso, e não enviam dados seus para o
+autor. O que eles guardam fica no seu computador. Só o Vox envia algo para fora: o texto das falas vai para o
+serviço de tradução que você mesmo configura, com a sua chave (item 4).
+
+1. O QUE O HUB ENVIA PELA INTERNET
+O Hub só se conecta ao GitHub (github.com), e só para isto:
+- ver se existe versão nova do Hub e dos apps.
+- baixar o instalador do Hub e os pacotes dos apps.
+- ler o texto das novidades de cada versão.
+Nesses pedidos não vai nenhum dado seu. Como em qualquer site, o GitHub vê o endereço de internet (IP) de quem
+faz o pedido, e trata isso pela política de privacidade dele.
+
+2. O QUE O HUB GUARDA NO SEU COMPUTADOR
+Na pasta %APPDATA%\OASIS Hub:
+- config.json: as suas escolhas (idioma, tema, pulso, brilho e as outras da engrenagem), as versões que você já
+  viu na janela de novidades e o aceite dos termos de uso.
+- termos.txt: a versão dos termos de uso que você aceitou no instalador.
+- janelas.json: o tamanho de cada janela no VR.
+- bateria.json: quanto tempo dura a bateria do seu óculos, separado pelo número de série do óculos.
+- log.txt: o que o Hub fez (abriu, atualizou, erros), para achar problemas. Ele não guarda o que você digita ou
+  cola, nem chaves, nem o seu nome de usuário do Windows.
+Esses arquivos não saem do seu computador. Apagar a pasta apaga tudo.
+
+3. O QUE O HUB LÊ ENQUANTO FUNCIONA
+- Do SteamVR: a posição do óculos e dos controles, os botões e as baterias.
+- Do Windows: o uso do processador, da memória e da placa de vídeo, e a imagem das janelas dos apps do próprio
+  Hub, para mostrá-las no VR.
+- A área de transferência, só quando você aperta a tecla Colar do teclado do Hub.
+- Quando você clica numa janela de app, o Hub pergunta ao Windows se o clique caiu num campo de texto, para abrir
+  o teclado, sem ler o que está escrito.
+Fora o que está no item 2, nada disso é gravado, e nada é enviado.
+
+4. OS APPS
+- Morph: não envia nada pela internet. Ele conversa com o VRChat dentro do seu computador, pelo OSC, que é um
+  recurso oficial do jogo, e lê a altura e o avatar em uso só enquanto está aberto. Guarda em %APPDATA%\Morph as
+  suas escolhas, as alturas favoritas e um log, e em %LOCALAPPDATA%\Morph o cache da tela dele. Versões antigas
+  escreviam no log o caminho da sua pasta de usuário (até a 2.1.6) e os endereços das placas de rede do
+  computador (até a 1.4.0), e deixavam o cache da tela delas em %APPDATA%\Morph e em %APPDATA%\VRC Size. O Morph
+  2.3.1 ou mais novo apaga essas linhas e esse cache ao abrir. Até você abrir uma dessas versões, eles continuam
+  lá, só no seu computador.
+- Glide: não envia nada pela internet. Ele conversa só com o SteamVR e com o OASIS Hub, no próprio computador.
+  Guarda em %APPDATA%\Glide as suas escolhas, um log e os arquivos que o SteamVR usa para reconhecer o app e os
+  botões. Dois desses arquivos têm caminhos de pastas do computador (a do Glide e a dos dados dele), que incluem
+  o seu nome de usuário do Windows. O log não guarda esse nome.
+- Holo: não envia nada pela internet. Ele mostra as suas telas no VR e manda os cliques e as teclas ao Windows.
+  A imagem das telas e o que você digita ficam só na memória, enquanto ele está aberto, e não são gravados. Para
+  abrir o teclado sozinho, ele pergunta ao Windows se o clique caiu num campo de texto, sem ler o que está
+  escrito. Guarda em %APPDATA%\Holo só onde fica o teclado em cada tela, o tamanho dele e se estava aberto.
+- Vox: é o único app que envia dados seus pela internet, e só para serviços que você mesmo configura, com as
+  suas contas e as suas chaves. O autor do Vox não recebe nada.
+  - Para traduzir, o texto das falas vai para o Claude, da Anthropic (api.anthropic.com): as suas falas, as das
+    pessoas que você ouve (com "traduzir os outros" ligado, que é o padrão), o que você digita na janela do Vox e
+    o seu vocabulário.
+  - A voz vira texto no seu computador. O áudio só sai dele se você escolher a transcrição na nuvem: aí o áudio
+    de cada fala, a sua e a das pessoas que você ouve, vai para a Groq (api.groq.com), junto com o seu
+    vocabulário. Ao abrir, o Vox manda também um segundo de silêncio, para conferir a chave.
+  - Ele baixa o modelo de voz do Hugging Face (huggingface.co) e confere, toda vez que abre, se existe versão
+    nova do modelo. Com placa NVIDIA, baixa uma vez bibliotecas da NVIDIA do PyPI (pypi.org). Nesses pedidos não
+    vai nenhum dado seu.
+  - Com "traduzir os outros" ligado, o Vox ouve tudo o que toca no seu fone, não só o jogo. O áudio não é gravado
+    em disco, e as falas e as legendas somem quando você fecha o Vox.
+  - Guarda em %APPDATA%\Vox as suas escolhas, o vocabulário, as chaves (cifradas pelo Windows, só para o seu
+    usuário), números de uso por dia, sem nenhum texto, e o log da sessão atual e da anterior, sem falas. O log
+    pode ter os nomes dos seus aparelhos de áudio e as palavras do seu vocabulário. O modelo de voz fica em
+    %USERPROFILE%\.cache\huggingface (uns 1,6 GB), e as bibliotecas da NVIDIA, em %LOCALAPPDATA%\Vox.
+  A Anthropic e a Groq tratam o que recebem pelas políticas de privacidade delas.
+O Morph e o Vox mostram a tela deles com o WebView2, um componente do Windows feito pela Microsoft, que segue a
+política de privacidade da Microsoft.
+
+5. SEUS DIREITOS
+A lei brasileira de proteção de dados (LGPD, Lei 13.709/2018) dá a você o direito de saber, corrigir e apagar os
+dados que alguém guarda sobre você. O autor do Hub não recebe nem guarda dados seus. Tudo o que o Hub e os apps
+guardam está no seu computador, sob o seu controle, nas pastas citadas acima. O que o Vox envia à Anthropic ou à
+Groq vai pela sua conta nesses serviços, e é com eles que você consulta ou apaga esses dados.
+
+6. MUDANÇAS E CONTATO
+Se uma versão nova mudar o que o Hub ou um app guarda ou envia, este aviso muda junto. A versão mais nova fica em
+https://github.com/saifergreen/oasis-hub-releases.
+Contato: servidor OASIS VRChat BR no Discord (https://discord.gg/b8RZ65ZDn5).
+
+
+==============================================================================
+
+
+OASIS HUB PRIVACY NOTICE (ENGLISH TRANSLATION)
+Version of November 28, 2026.
+
+Summary: OASIS Hub and its apps have no accounts, no ads and no usage tracking, and they do not send your data
+to the author. What they store stays on your computer. Only Vox sends anything out: the text of what is said goes
+to the translation service you set up yourself, with your own key (item 4).
+
+1. WHAT THE HUB SENDS OVER THE INTERNET
+The Hub only connects to GitHub (github.com), and only to:
+- check for new versions of the Hub and the apps.
+- download the Hub installer and the app packages.
+- read the release notes of each version.
+None of your data goes in these requests. As with any website, GitHub sees the internet address (IP) of whoever
+makes the request, and handles it under its own privacy policy.
+
+2. WHAT THE HUB STORES ON YOUR COMPUTER
+In the folder %APPDATA%\OASIS Hub:
+- config.json: your choices (language, theme, wrist, brightness and the other settings), the versions you have
+  already seen in the news window and your acceptance of the terms of use.
+- termos.txt: the version of the terms of use you accepted in the installer.
+- janelas.json: the size of each window in VR.
+- bateria.json: how long your headset's battery lasts, keyed by the headset's serial number.
+- log.txt: what the Hub did (opened, updated, errors), to find problems. It does not store what you type or
+  paste, keys, or your Windows user name.
+These files never leave your computer. Deleting the folder deletes everything.
+
+3. WHAT THE HUB READS WHILE RUNNING
+- From SteamVR: the position of the headset and controllers, the buttons and the batteries.
+- From Windows: processor, memory and graphics card usage, and the image of the windows of the Hub's own apps,
+  to show them in VR.
+- The clipboard, only when you press the Paste key on the Hub's keyboard.
+- When you click on an app window, the Hub asks Windows whether the click landed on a text field, to open the
+  keyboard, without reading what is written there.
+Apart from what is listed in item 2, none of this is stored, and nothing is sent.
+
+4. THE APPS
+- Morph: sends nothing over the internet. It talks to VRChat inside your computer, through OSC, an official
+  feature of the game, and reads the height and the avatar in use only while it is open. It stores your choices,
+  favorite heights and a log in %APPDATA%\Morph, and its screen cache in %LOCALAPPDATA%\Morph. Old versions
+  wrote the path of your user folder (up to 2.1.6) and the addresses of the computer's network adapters (up to
+  1.4.0) to the log, and left their screen cache in %APPDATA%\Morph and %APPDATA%\VRC Size. Morph 2.3.1 or newer
+  deletes those lines and that cache when it opens. Until you open one of those versions, they stay there, only
+  on your computer.
+- Glide: sends nothing over the internet. It only talks to SteamVR and to OASIS Hub, on your own computer. It
+  stores your choices, a log and the files SteamVR uses to recognize the app and its buttons in %APPDATA%\Glide.
+  Two of those files have paths of folders on the computer (Glide's folder and its data folder), which include
+  your Windows user name. The log does not store that name.
+- Holo: sends nothing over the internet. It shows your screens in VR and sends clicks and keys to Windows. The
+  image of the screens and what you type stay only in memory, while it is open, and are not stored. To open the
+  keyboard by itself, it asks Windows whether the click landed on a text field, without reading what is written
+  there. It stores only where the keyboard sits on each screen, its size and whether it was open, in
+  %APPDATA%\Holo.
+- Vox: the only app that sends your data over the internet, and only to services you set up yourself, with your
+  own accounts and keys. The author of Vox receives nothing.
+  - To translate, the text of what is said goes to Claude, by Anthropic (api.anthropic.com): what you say, what
+    the people you hear say (with "translate others" on, which is the default), what you type in the Vox window
+    and your vocabulary.
+  - Voice is turned into text on your computer. Audio only leaves it if you choose cloud transcription: then the
+    audio of each utterance, yours and that of the people you hear, goes to Groq (api.groq.com), along with your
+    vocabulary. When it opens, Vox also sends one second of silence, to check the key.
+  - It downloads the voice model from Hugging Face (huggingface.co) and checks, every time it opens, whether
+    there is a new version of the model. With an NVIDIA card, it downloads NVIDIA libraries from PyPI (pypi.org)
+    once. None of your data goes in these requests.
+  - With "translate others" on, Vox listens to everything that plays in your headphones, not only the game.
+    Audio is never saved to disk, and the utterances and captions are gone when you close Vox.
+  - It stores your choices, the vocabulary, the keys (encrypted by Windows, for your user only), daily usage
+    numbers, with no text, and the log of the current and the previous session, with no utterances, in
+    %APPDATA%\Vox. The log may have the names of your audio devices and the words of your vocabulary. The voice
+    model is kept in %USERPROFILE%\.cache\huggingface (about 1.6 GB), and the NVIDIA libraries in
+    %LOCALAPPDATA%\Vox.
+  Anthropic and Groq handle what they receive under their own privacy policies.
+Morph and Vox show their screen with WebView2, a Windows component made by Microsoft, which follows Microsoft's
+privacy policy.
+
+5. YOUR RIGHTS
+The Brazilian data protection law (LGPD, Law 13,709/2018) gives you the right to know, correct and delete the
+data someone holds about you. The Hub's author does not receive or hold your data. Everything the Hub and the
+apps store is on your computer, under your control, in the folders listed above. What Vox sends to Anthropic or
+Groq goes through your account with those services, and they are the ones you ask to see or delete that data.
+
+6. CHANGES AND CONTACT
+If a new version changes what the Hub or an app stores or sends, this notice changes with it. The latest version
+is at https://github.com/saifergreen/oasis-hub-releases.
+Contact: the OASIS VRChat BR server on Discord (https://discord.gg/b8RZ65ZDn5).
