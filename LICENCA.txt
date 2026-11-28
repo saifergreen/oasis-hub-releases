@@ -1,0 +1,131 @@
+﻿LICENÇA DE USO DO OASIS HUB
+Versão de 28 de novembro de 2026.
+
+Copyright (c) 2026 Saifer Green. Todos os direitos reservados.
+
+Esta licença vale para o OASIS Hub e para os apps que ele instala (Vox, Morph, Glide e Holo). Aqui eles são
+chamados de "o programa". Ao instalar ou usar o programa, você aceita esta licença. Se não aceitar, não instale.
+
+1. O QUE VOCÊ PODE FAZER
+- Instalar e usar o programa de graça, para uso pessoal.
+- Mostrar o programa em vídeos, transmissões e imagens, desde que não o apresente como seu.
+
+2. O QUE VOCÊ NÃO PODE FAZER SEM AUTORIZAÇÃO POR ESCRITO DO AUTOR
+- Distribuir, publicar ou hospedar o programa, inteiro ou em partes, em qualquer outro lugar. O lugar oficial
+  para baixar é https://github.com/saifergreen/oasis-hub-releases.
+- Vender, alugar ou cobrar pelo programa, ou colocá-lo dentro de outro produto ou serviço.
+- Modificar, adaptar ou portar o programa, ou criar outro programa a partir dele.
+- Descompilar, desmontar, extrair o código ou fazer engenharia reversa do programa, a não ser nos casos em que a
+  lei garante esse direito.
+- Tirar ou trocar o nome do autor, os créditos, os nomes ou as logos do programa, ou apresentar o programa como seu.
+- Usar fora do programa as chaves e os endereços que ele usa para baixar os apps e as atualizações.
+
+3. DE QUEM É O PROGRAMA
+O programa é licenciado, não vendido. O código, o visual, os textos, as logos e os nomes OASIS Hub, Vox, Morph,
+Glide e Holo pertencem ao autor. Eles são protegidos pelas leis brasileiras de programa de computador
+(Lei 9.609/1998) e de direitos autorais (Lei 9.610/1998) e pelos tratados internacionais.
+
+4. COMPONENTES DE OUTRAS PESSOAS
+O programa leva componentes de terceiros, como o Python, as fontes e algumas bibliotecas. Cada um tem a própria
+licença, que está no arquivo LICENCAS-DE-TERCEIROS.txt, na pasta do Hub e na de cada app. Esta licença não muda
+os direitos que aquelas licenças dão a você. As bibliotecas de execução da Microsoft (o Visual C++ e o Universal
+CRT) e as bibliotecas da Intel que vão junto com o programa não são de código aberto e só podem ser usadas com
+ele: você não pode modificá-las, descompilá-las, desmontá-las, fazer engenharia reversa delas nem distribuí-las.
+Até onde a lei permite, a Microsoft e a Intel não dão garantia sobre essas bibliotecas e não respondem por danos
+causados pelo uso delas.
+
+5. OUTRAS EMPRESAS
+O programa funciona com o SteamVR e com jogos e aparelhos de outras empresas. SteamVR, VRChat, Meta Quest,
+Virtual Desktop e Windows são marcas dos seus donos. O OASIS Hub é um projeto independente. Ele não é afiliado,
+patrocinado nem aprovado pela Valve, pela VRChat, pela Meta, pela Virtual Desktop, pela Microsoft, pela Intel nem
+por outra empresa de quem ele usa componentes.
+
+6. ATUALIZAÇÕES
+O programa procura versões novas e se atualiza sozinho pela internet, e baixa os apps quando você pede. O autor
+pode mudar, parar de atualizar ou encerrar o programa quando quiser. Uma versão nova pode vir com uma licença nova.
+
+7. PRIVACIDADE
+O que o programa guarda e o que ele envia pela internet está no arquivo PRIVACIDADE.txt, na pasta do programa.
+
+8. SEM GARANTIA
+O programa é gratuito e é entregue como está, sem garantia de que vai funcionar sempre, em todo computador ou sem
+erros. Até onde a lei permite, o autor não responde por danos ou perdas causados pelo uso do programa.
+
+9. FIM DA LICENÇA
+A licença vale enquanto você cumprir o que está aqui. Se descumprir, ela acaba na hora, e você deve desinstalar o
+programa e apagar as cópias que tiver.
+
+10. LEI
+Esta licença segue as leis do Brasil. A versão em português é a que vale. A tradução em inglês abaixo é só para
+ajudar.
+
+Contato: servidor OASIS VRChat BR no Discord (https://discord.gg/b8RZ65ZDn5).
+
+
+==============================================================================
+
+
+OASIS HUB LICENSE (ENGLISH TRANSLATION)
+Version of November 28, 2026.
+
+Copyright (c) 2026 Saifer Green. All rights reserved.
+
+This license covers OASIS Hub and the apps it installs (Vox, Morph, Glide and Holo), called "the program" here.
+By installing or using the program, you accept this license. If you do not accept it, do not install.
+
+1. WHAT YOU MAY DO
+- Install and use the program for free, for personal use.
+- Show the program in videos, streams and images, as long as you do not present it as your own.
+
+2. WHAT YOU MAY NOT DO WITHOUT THE AUTHOR'S WRITTEN PERMISSION
+- Distribute, publish or host the program, in whole or in part, anywhere else. The official download page is
+  https://github.com/saifergreen/oasis-hub-releases.
+- Sell, rent or charge for the program, or include it in another product or service.
+- Modify, adapt or port the program, or create another program from it.
+- Decompile, disassemble, extract the code of or reverse engineer the program, except where the law guarantees
+  that right.
+- Remove or replace the author's name, the credits, or the program's names or logos, or present the program as
+  your own.
+- Use, outside the program, the keys and addresses it uses to download the apps and updates.
+
+3. OWNERSHIP
+The program is licensed, not sold. The code, the visual design, the texts, the logos and the names OASIS Hub, Vox,
+Morph, Glide and Holo belong to the author. They are protected by the Brazilian software law (Law 9,609/1998) and
+copyright law (Law 9,610/1998) and by international treaties.
+
+4. THIRD-PARTY COMPONENTS
+The program ships third-party components, such as Python, the fonts and some libraries. Each one has its own
+license, found in the file LICENCAS-DE-TERCEIROS.txt, in the Hub's folder and in each app's folder. This license
+does not change the rights those licenses give you. Microsoft's runtime libraries (Visual C++ and the Universal
+CRT) and the Intel libraries shipped with the program are not open source and may only be used with it: you may
+not modify, decompile, disassemble, reverse engineer or distribute them. To the extent the law allows, Microsoft
+and Intel give no warranty for those libraries and are not liable for damages caused by their use.
+
+5. OTHER COMPANIES
+The program works with SteamVR and with games and devices from other companies. SteamVR, VRChat, Meta Quest,
+Virtual Desktop and Windows are trademarks of their owners. OASIS Hub is an independent project. It is not
+affiliated with, sponsored by or endorsed by Valve, VRChat, Meta, Virtual Desktop, Microsoft, Intel or any other
+company whose components it uses.
+
+6. UPDATES
+The program looks for new versions and updates itself over the internet, and downloads the apps when you ask.
+The author may change, stop updating or discontinue the program at any time. A new version may come with a new
+license.
+
+7. PRIVACY
+What the program stores and what it sends over the internet is described in the file PRIVACIDADE.txt, in the
+program's folder.
+
+8. NO WARRANTY
+The program is free and provided as is, with no warranty that it will always work, on every computer or without
+errors. To the extent the law allows, the author is not liable for damages or losses caused by using the program.
+
+9. TERMINATION
+The license lasts while you follow these terms. If you break them, it ends immediately, and you must uninstall
+the program and delete any copies you have.
+
+10. LAW
+This license is governed by the laws of Brazil. The Portuguese version is the one that applies. This English
+translation is provided for convenience only.
+
+Contact: the OASIS VRChat BR server on Discord (https://discord.gg/b8RZ65ZDn5).
