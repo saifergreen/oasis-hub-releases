@@ -1,5 +1,5 @@
 ﻿AVISO DE PRIVACIDADE DO OASIS HUB
-Versão de 28 de novembro de 2026.
+Versão de 29 de novembro de 2026.
 
 Resumo: o OASIS Hub e os apps dele não têm cadastro, anúncios nem medição de uso, e não enviam dados seus para o
 autor. O que eles guardam fica no seu computador. Só o Vox envia algo para fora: o texto das falas vai para o
@@ -48,7 +48,10 @@ Fora o que está no item 2, nada disso é gravado, e nada é enviado.
 - Holo: não envia nada pela internet. Ele mostra as suas telas no VR e manda os cliques e as teclas ao Windows.
   A imagem das telas e o que você digita ficam só na memória, enquanto ele está aberto, e não são gravados. Para
   abrir o teclado sozinho, ele pergunta ao Windows se o clique caiu num campo de texto, sem ler o que está
-  escrito. Guarda em %APPDATA%\Holo só onde fica o teclado em cada tela, o tamanho dele e se estava aberto.
+  escrito. Para avisar quando o Windows não deixa ele controlar o PC (um programa aberto como administrador), ele
+  pergunta ao Windows o nível de permissão do programa da janela debaixo do laser e da janela em primeiro plano,
+  sem ler nada do que elas mostram. Guarda em %APPDATA%\Holo só onde fica o teclado em cada tela, o tamanho dele
+  e se estava aberto.
 - Vox: é o único app que envia dados seus pela internet, e só para serviços que você mesmo configura, com as
   suas contas e as suas chaves. O autor do Vox não recebe nada.
   - Para traduzir, o texto das falas vai para o Claude, da Anthropic (api.anthropic.com): as suas falas, as das
@@ -86,7 +89,7 @@ Contato: servidor OASIS VRChat BR no Discord (https://discord.gg/b8RZ65ZDn5).
 
 
 OASIS HUB PRIVACY NOTICE (ENGLISH TRANSLATION)
-Version of November 28, 2026.
+Version of November 29, 2026.
 
 Summary: OASIS Hub and its apps have no accounts, no ads and no usage tracking, and they do not send your data
 to the author. What they store stays on your computer. Only Vox sends anything out: the text of what is said goes
@@ -135,8 +138,10 @@ Apart from what is listed in item 2, none of this is stored, and nothing is sent
 - Holo: sends nothing over the internet. It shows your screens in VR and sends clicks and keys to Windows. The
   image of the screens and what you type stay only in memory, while it is open, and are not stored. To open the
   keyboard by itself, it asks Windows whether the click landed on a text field, without reading what is written
-  there. It stores only where the keyboard sits on each screen, its size and whether it was open, in
-  %APPDATA%\Holo.
+  there. To warn you when Windows does not let it control the PC (a program opened as administrator), it asks
+  Windows the permission level of the program of the window under the laser and of the window in the
+  foreground, without reading anything they show. It stores only where the keyboard sits on each screen, its
+  size and whether it was open, in %APPDATA%\Holo.
 - Vox: the only app that sends your data over the internet, and only to services you set up yourself, with your
   own accounts and keys. The author of Vox receives nothing.
   - To translate, the text of what is said goes to Claude, by Anthropic (api.anthropic.com): what you say, what
