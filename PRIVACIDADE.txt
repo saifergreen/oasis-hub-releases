@@ -51,8 +51,10 @@ Fora o que está no item 2, nada disso é gravado, e nada é enviado.
   abrir o teclado sozinho, ele pergunta ao Windows se o clique caiu num campo de texto, sem ler o que está
   escrito. Para avisar quando o Windows não deixa ele controlar o PC (um programa aberto como administrador), ele
   pergunta ao Windows o nível de permissão do programa da janela debaixo do laser e da janela em primeiro plano,
-  sem ler nada do que elas mostram. Guarda em %APPDATA%\Holo só onde fica o teclado em cada tela, o tamanho dele
-  e se estava aberto.
+  sem ler nada do que elas mostram. Guarda em %APPDATA%\Holo onde fica o teclado em cada tela, o tamanho dele e
+  se estava aberto, e um arquivo de diagnóstico, para achar problemas, com informações técnicas: as versões do
+  Holo e do Windows, as placas de vídeo, os monitores e os erros. Esse arquivo não guarda a imagem das telas, o
+  que você digita, onde você clica, o que você copia, nem o nome de outros programas ou janelas.
 - Vox: é o único app que envia dados seus pela internet, e só para serviços que você mesmo configura, com as
   suas contas e as suas chaves. O autor do Vox não recebe nada.
   - Para traduzir, o texto das falas vai para o Claude, da Anthropic (api.anthropic.com): as suas falas, as das
@@ -142,8 +144,11 @@ Apart from what is listed in item 2, none of this is stored, and nothing is sent
   keyboard by itself, it asks Windows whether the click landed on a text field, without reading what is written
   there. To warn you when Windows does not let it control the PC (a program opened as administrator), it asks
   Windows the permission level of the program of the window under the laser and of the window in the
-  foreground, without reading anything they show. It stores only where the keyboard sits on each screen, its
-  size and whether it was open, in %APPDATA%\Holo.
+  foreground, without reading anything they show. It stores in %APPDATA%\Holo where the keyboard sits on each
+  screen, its size and whether it was open, and a diagnostic file, to find problems, with technical
+  information: the Holo and Windows versions, the graphics cards, the monitors and the errors. That file does
+  not store the image of the screens, what you type, where you click, what you copy, or the names of other
+  programs or windows.
 - Vox: the only app that sends your data over the internet, and only to services you set up yourself, with your
   own accounts and keys. The author of Vox receives nothing.
   - To translate, the text of what is said goes to Claude, by Anthropic (api.anthropic.com): what you say, what
