@@ -35,12 +35,13 @@ Fora o que está no item 2, nada disso é gravado, e nada é enviado.
 
 4. OS APPS
 - Morph: não envia nada pela internet. Ele conversa com o VRChat dentro do seu computador, pelo OSC, que é um
-  recurso oficial do jogo, e lê a altura e o avatar em uso só enquanto está aberto. Guarda em %APPDATA%\Morph as
-  suas escolhas, as alturas favoritas e um log, e em %LOCALAPPDATA%\Morph o cache da tela dele. Versões antigas
-  escreviam no log o caminho da sua pasta de usuário (até a 2.1.6) e os endereços das placas de rede do
-  computador (até a 1.4.0), e deixavam o cache da tela delas em %APPDATA%\Morph e em %APPDATA%\VRC Size. O Morph
-  2.3.1 ou mais novo apaga essas linhas e esse cache ao abrir. Até você abrir uma dessas versões, eles continuam
-  lá, só no seu computador.
+  recurso oficial do jogo, e lê a altura e o avatar em uso só enquanto está aberto. Enquanto não acha o VRChat,
+  ele olha na lista de programas abertos se o VRChat está aberto, só pelo nome, sem guardar nada. Guarda em
+  %APPDATA%\Morph as suas escolhas, as alturas favoritas e um log, e em %LOCALAPPDATA%\Morph o cache da tela
+  dele. Versões antigas escreviam no log o caminho da sua pasta de usuário (até a 2.1.6) e os endereços das
+  placas de rede do computador (até a 1.4.0), e deixavam o cache da tela delas em %APPDATA%\Morph e em
+  %APPDATA%\VRC Size. O Morph 2.3.1 ou mais novo apaga essas linhas e esse cache ao abrir. Até você abrir uma
+  dessas versões, eles continuam lá, só no seu computador.
 - Glide: não envia nada pela internet. Ele conversa só com o SteamVR e com o OASIS Hub, no próprio computador.
   Guarda em %APPDATA%\Glide as suas escolhas, um log e os arquivos que o SteamVR usa para reconhecer o app e os
   botões. Dois desses arquivos têm caminhos de pastas do computador (a do Glide e a dos dados dele), que incluem
@@ -125,12 +126,13 @@ Apart from what is listed in item 2, none of this is stored, and nothing is sent
 
 4. THE APPS
 - Morph: sends nothing over the internet. It talks to VRChat inside your computer, through OSC, an official
-  feature of the game, and reads the height and the avatar in use only while it is open. It stores your choices,
-  favorite heights and a log in %APPDATA%\Morph, and its screen cache in %LOCALAPPDATA%\Morph. Old versions
-  wrote the path of your user folder (up to 2.1.6) and the addresses of the computer's network adapters (up to
-  1.4.0) to the log, and left their screen cache in %APPDATA%\Morph and %APPDATA%\VRC Size. Morph 2.3.1 or newer
-  deletes those lines and that cache when it opens. Until you open one of those versions, they stay there, only
-  on your computer.
+  feature of the game, and reads the height and the avatar in use only while it is open. While it cannot find
+  VRChat, it checks the list of open programs to see whether VRChat is open, by name only, storing nothing. It
+  stores your choices, favorite heights and a log in %APPDATA%\Morph, and its screen cache in
+  %LOCALAPPDATA%\Morph. Old versions wrote the path of your user folder (up to 2.1.6) and the addresses of the
+  computer's network adapters (up to 1.4.0) to the log, and left their screen cache in %APPDATA%\Morph and
+  %APPDATA%\VRC Size. Morph 2.3.1 or newer deletes those lines and that cache when it opens. Until you open one
+  of those versions, they stay there, only on your computer.
 - Glide: sends nothing over the internet. It only talks to SteamVR and to OASIS Hub, on your own computer. It
   stores your choices, a log and the files SteamVR uses to recognize the app and its buttons in %APPDATA%\Glide.
   Two of those files have paths of folders on the computer (Glide's folder and its data folder), which include
