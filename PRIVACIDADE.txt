@@ -20,8 +20,9 @@ Na pasta %APPDATA%\OASIS Hub:
 - termos.txt: a versão dos termos de uso que você aceitou no instalador.
 - janelas.json: o tamanho de cada janela no VR.
 - bateria.json: quanto tempo dura a bateria do seu óculos, separado pelo número de série do óculos.
-- log.txt: o que o Hub fez (abriu, atualizou, erros), para achar problemas. Ele não guarda o que você digita ou
-  cola, nem chaves, nem o seu nome de usuário do Windows.
+- log.txt: o que o Hub fez (abriu, atualizou, erros, quando um app fechou), para achar problemas. Ao abrir, ele
+  anota também a versão do Windows, o tamanho e a escala dos monitores e o nome das placas de vídeo. Ele não
+  guarda o que você digita ou cola, nem chaves, nem o seu nome de usuário do Windows.
 Esses arquivos não saem do seu computador. Apagar a pasta apaga tudo.
 
 3. O QUE O HUB LÊ ENQUANTO FUNCIONA
@@ -53,8 +54,9 @@ Fora o que está no item 2, nada disso é gravado, e nada é enviado.
   pergunta ao Windows o nível de permissão do programa da janela debaixo do laser e da janela em primeiro plano,
   sem ler nada do que elas mostram. Guarda em %APPDATA%\Holo onde fica o teclado em cada tela, o tamanho dele e
   se estava aberto, e um arquivo de diagnóstico, para achar problemas, com informações técnicas: as versões do
-  Holo e do Windows, as placas de vídeo, os monitores e os erros. Esse arquivo não guarda a imagem das telas, o
-  que você digita, onde você clica, o que você copia, nem o nome de outros programas ou janelas.
+  Holo e do Windows, as placas de vídeo, os monitores, o desempenho dele (tempos e uso do processador) e os
+  erros. Esse arquivo não guarda a imagem das telas, o que você digita, onde você clica, o que você copia, nem o
+  nome de outros programas ou janelas.
 - Vox: é o único app que envia dados seus pela internet, e só para serviços que você mesmo configura, com as
   suas contas e as suas chaves. O autor do Vox não recebe nada.
   - Para traduzir, o texto das falas vai para o Claude, da Anthropic (api.anthropic.com): as suas falas, as das
@@ -68,6 +70,9 @@ Fora o que está no item 2, nada disso é gravado, e nada é enviado.
     vai nenhum dado seu.
   - Com "traduzir os outros" ligado, o Vox ouve tudo o que toca no seu fone, não só o jogo. O áudio não é gravado
     em disco, e as falas e as legendas somem quando você fecha o Vox.
+  - Para avisar quando o VRChat está fechado ou com o OSC desligado, ele olha na lista de programas abertos se o
+    VRChat está aberto, só pelo nome, e pergunta ao VRChat, no próprio computador, se o OSC está ligado. A
+    resposta traz o avatar em uso, mas o Vox só vê se ela veio, sem guardar nada.
   - Guarda em %APPDATA%\Vox as suas escolhas, o vocabulário, as chaves (cifradas pelo Windows, só para o seu
     usuário), números de uso por dia, sem nenhum texto, e o log da sessão atual e da anterior, sem falas. O log
     pode ter os nomes dos seus aparelhos de áudio e as palavras do seu vocabulário. O modelo de voz fica em
@@ -113,8 +118,9 @@ In the folder %APPDATA%\OASIS Hub:
 - termos.txt: the version of the terms of use you accepted in the installer.
 - janelas.json: the size of each window in VR.
 - bateria.json: how long your headset's battery lasts, keyed by the headset's serial number.
-- log.txt: what the Hub did (opened, updated, errors), to find problems. It does not store what you type or
-  paste, keys, or your Windows user name.
+- log.txt: what the Hub did (opened, updated, errors, when an app closed), to find problems. When it opens, it
+  also notes the Windows version, the size and scale of the monitors and the names of the graphics cards. It
+  does not store what you type or paste, keys, or your Windows user name.
 These files never leave your computer. Deleting the folder deletes everything.
 
 3. WHAT THE HUB READS WHILE RUNNING
@@ -146,9 +152,9 @@ Apart from what is listed in item 2, none of this is stored, and nothing is sent
   Windows the permission level of the program of the window under the laser and of the window in the
   foreground, without reading anything they show. It stores in %APPDATA%\Holo where the keyboard sits on each
   screen, its size and whether it was open, and a diagnostic file, to find problems, with technical
-  information: the Holo and Windows versions, the graphics cards, the monitors and the errors. That file does
-  not store the image of the screens, what you type, where you click, what you copy, or the names of other
-  programs or windows.
+  information: the Holo and Windows versions, the graphics cards, the monitors, its performance (timings and
+  processor use) and the errors. That file does not store the image of the screens, what you type, where you
+  click, what you copy, or the names of other programs or windows.
 - Vox: the only app that sends your data over the internet, and only to services you set up yourself, with your
   own accounts and keys. The author of Vox receives nothing.
   - To translate, the text of what is said goes to Claude, by Anthropic (api.anthropic.com): what you say, what
@@ -162,6 +168,9 @@ Apart from what is listed in item 2, none of this is stored, and nothing is sent
     once. None of your data goes in these requests.
   - With "translate others" on, Vox listens to everything that plays in your headphones, not only the game.
     Audio is never saved to disk, and the utterances and captions are gone when you close Vox.
+  - To warn you when VRChat is closed or has OSC turned off, it checks the list of open programs to see whether
+    VRChat is open, by name only, and asks VRChat, on your own computer, whether OSC is on. The answer includes
+    the avatar in use, but Vox only checks that it came, storing nothing.
   - It stores your choices, the vocabulary, the keys (encrypted by Windows, for your user only), daily usage
     numbers, with no text, and the log of the current and the previous session, with no utterances, in
     %APPDATA%\Vox. The log may have the names of your audio devices and the words of your vocabulary. The voice
