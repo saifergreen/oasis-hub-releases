@@ -1,5 +1,5 @@
 ﻿AVISO DE PRIVACIDADE DO OASIS HUB
-Versão de 29 de novembro de 2026.
+Versão de 2 de dezembro de 2026.
 
 Resumo: o OASIS Hub e os apps dele não têm cadastro, anúncios nem medição de uso, e não enviam dados seus para o
 autor. O que eles guardam fica no seu computador. Só o Vox envia algo para fora: o texto das falas vai para o
@@ -38,11 +38,12 @@ Fora o que está no item 2, nada disso é gravado, e nada é enviado.
 - Morph: não envia nada pela internet. Ele conversa com o VRChat dentro do seu computador, pelo OSC, que é um
   recurso oficial do jogo, e lê a altura e o avatar em uso só enquanto está aberto. Enquanto não acha o VRChat,
   ele olha na lista de programas abertos se o VRChat está aberto, só pelo nome, sem guardar nada. Guarda em
-  %APPDATA%\Morph as suas escolhas, as alturas favoritas e um log, e em %LOCALAPPDATA%\Morph o cache da tela
-  dele. Versões antigas escreviam no log o caminho da sua pasta de usuário (até a 2.1.6) e os endereços das
-  placas de rede do computador (até a 1.4.0), e deixavam o cache da tela delas em %APPDATA%\Morph e em
-  %APPDATA%\VRC Size. O Morph 2.3.1 ou mais novo apaga essas linhas e esse cache ao abrir. Até você abrir uma
-  dessas versões, eles continuam lá, só no seu computador.
+  %APPDATA%\Morph as suas escolhas, as alturas favoritas e um log. Versões antigas escreviam no log o caminho
+  da sua pasta de usuário (até a 2.1.6) e os endereços das placas de rede do computador (até a 1.4.0), e
+  deixavam o cache da tela delas em %APPDATA%\Morph, em %APPDATA%\VRC Size e em %LOCALAPPDATA%\Morph (até a
+  2.3.5). O Morph 2.3.1 ou mais novo apaga essas linhas e o cache em %APPDATA% ao abrir, e o 3.0.1 ou mais novo
+  apaga também o de %LOCALAPPDATA%\Morph. Até você abrir uma dessas versões, eles continuam lá, só no seu
+  computador.
 - Glide: não envia nada pela internet. Ele conversa só com o SteamVR e com o OASIS Hub, no próprio computador.
   Guarda em %APPDATA%\Glide as suas escolhas, um log e os arquivos que o SteamVR usa para reconhecer o app e os
   botões. Dois desses arquivos têm caminhos de pastas do computador (a do Glide e a dos dados dele), que incluem
@@ -78,8 +79,8 @@ Fora o que está no item 2, nada disso é gravado, e nada é enviado.
     pode ter os nomes dos seus aparelhos de áudio e as palavras do seu vocabulário. O modelo de voz fica em
     %USERPROFILE%\.cache\huggingface (uns 1,6 GB), e as bibliotecas da NVIDIA, em %LOCALAPPDATA%\Vox.
   A Anthropic e a Groq tratam o que recebem pelas políticas de privacidade delas.
-O Morph e o Vox mostram a tela deles com o WebView2, um componente do Windows feito pela Microsoft, que segue a
-política de privacidade da Microsoft.
+O Vox mostra a tela dele com o WebView2, um componente do Windows feito pela Microsoft, que segue a política de
+privacidade da Microsoft.
 
 5. SEUS DIREITOS
 A lei brasileira de proteção de dados (LGPD, Lei 13.709/2018) dá a você o direito de saber, corrigir e apagar os
@@ -97,7 +98,7 @@ Contato: servidor OASIS VRChat BR no Discord (https://discord.gg/b8RZ65ZDn5).
 
 
 OASIS HUB PRIVACY NOTICE (ENGLISH TRANSLATION)
-Version of November 29, 2026.
+Version of December 2, 2026.
 
 Summary: OASIS Hub and its apps have no accounts, no ads and no usage tracking, and they do not send your data
 to the author. What they store stays on your computer. Only Vox sends anything out: the text of what is said goes
@@ -136,11 +137,12 @@ Apart from what is listed in item 2, none of this is stored, and nothing is sent
 - Morph: sends nothing over the internet. It talks to VRChat inside your computer, through OSC, an official
   feature of the game, and reads the height and the avatar in use only while it is open. While it cannot find
   VRChat, it checks the list of open programs to see whether VRChat is open, by name only, storing nothing. It
-  stores your choices, favorite heights and a log in %APPDATA%\Morph, and its screen cache in
-  %LOCALAPPDATA%\Morph. Old versions wrote the path of your user folder (up to 2.1.6) and the addresses of the
-  computer's network adapters (up to 1.4.0) to the log, and left their screen cache in %APPDATA%\Morph and
-  %APPDATA%\VRC Size. Morph 2.3.1 or newer deletes those lines and that cache when it opens. Until you open one
-  of those versions, they stay there, only on your computer.
+  stores your choices, favorite heights and a log in %APPDATA%\Morph. Old versions wrote the path of your user
+  folder (up to 2.1.6) and the addresses of the computer's network adapters (up to 1.4.0) to the log, and left
+  their screen cache in %APPDATA%\Morph, in %APPDATA%\VRC Size and in %LOCALAPPDATA%\Morph (up to 2.3.5).
+  Morph 2.3.1 or newer deletes those lines and the cache in %APPDATA% when it opens, and 3.0.1 or newer also
+  deletes the one in %LOCALAPPDATA%\Morph. Until you open one of those versions, they stay there, only on your
+  computer.
 - Glide: sends nothing over the internet. It only talks to SteamVR and to OASIS Hub, on your own computer. It
   stores your choices, a log and the files SteamVR uses to recognize the app and its buttons in %APPDATA%\Glide.
   Two of those files have paths of folders on the computer (Glide's folder and its data folder), which include
@@ -177,8 +179,8 @@ Apart from what is listed in item 2, none of this is stored, and nothing is sent
     model is kept in %USERPROFILE%\.cache\huggingface (about 1.6 GB), and the NVIDIA libraries in
     %LOCALAPPDATA%\Vox.
   Anthropic and Groq handle what they receive under their own privacy policies.
-Morph and Vox show their screen with WebView2, a Windows component made by Microsoft, which follows Microsoft's
-privacy policy.
+Vox shows its screen with WebView2, a Windows component made by Microsoft, which follows Microsoft's privacy
+policy.
 
 5. YOUR RIGHTS
 The Brazilian data protection law (LGPD, Law 13,709/2018) gives you the right to know, correct and delete the
