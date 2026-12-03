@@ -45,9 +45,9 @@ Fora o que está no item 2, nada disso é gravado, e nada é enviado.
   apaga também o de %LOCALAPPDATA%\Morph. Até você abrir uma dessas versões, eles continuam lá, só no seu
   computador.
 - Glide: não envia nada pela internet. Ele conversa só com o SteamVR e com o OASIS Hub, no próprio computador.
-  Guarda em %APPDATA%\Glide as suas escolhas, um log e os arquivos que o SteamVR usa para reconhecer o app e os
-  botões. Dois desses arquivos têm caminhos de pastas do computador (a do Glide e a dos dados dele), que incluem
-  o seu nome de usuário do Windows. O log não guarda esse nome.
+  Guarda em %APPDATA%\Glide as suas escolhas, o log da sessão atual e o da anterior e os arquivos que o SteamVR
+  usa para reconhecer o app e os botões. Dois desses arquivos têm caminhos de pastas do computador (a do Glide e
+  a dos dados dele), que incluem o seu nome de usuário do Windows. Os logs não guardam esse nome.
 - Holo: não envia nada pela internet. Ele mostra as suas telas no VR e manda os cliques e as teclas ao Windows.
   A imagem das telas e o que você digita ficam só na memória, enquanto ele está aberto, e não são gravados. Para
   abrir o teclado sozinho, ele pergunta ao Windows se o clique caiu num campo de texto, sem ler o que está
@@ -144,9 +144,9 @@ Apart from what is listed in item 2, none of this is stored, and nothing is sent
   deletes the one in %LOCALAPPDATA%\Morph. Until you open one of those versions, they stay there, only on your
   computer.
 - Glide: sends nothing over the internet. It only talks to SteamVR and to OASIS Hub, on your own computer. It
-  stores your choices, a log and the files SteamVR uses to recognize the app and its buttons in %APPDATA%\Glide.
-  Two of those files have paths of folders on the computer (Glide's folder and its data folder), which include
-  your Windows user name. The log does not store that name.
+  stores your choices, the log of the current and the previous session and the files SteamVR uses to recognize
+  the app and its buttons in %APPDATA%\Glide. Two of those files have paths of folders on the computer (Glide's
+  folder and its data folder), which include your Windows user name. The logs do not store that name.
 - Holo: sends nothing over the internet. It shows your screens in VR and sends clicks and keys to Windows. The
   image of the screens and what you type stay only in memory, while it is open, and are not stored. To open the
   keyboard by itself, it asks Windows whether the click landed on a text field, without reading what is written
