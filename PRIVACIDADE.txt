@@ -27,11 +27,11 @@ Esses arquivos não saem do seu computador. Apagar a pasta apaga tudo.
 
 3. O QUE O HUB LÊ ENQUANTO FUNCIONA
 - Do SteamVR: a posição do óculos e dos controles, os botões e as baterias.
-- Do Windows: o uso do processador, da memória e da placa de vídeo, e a imagem das janelas dos apps do próprio
-  Hub, para mostrá-las no VR.
+- Do Windows: o uso do processador, da memória e da placa de vídeo.
+- Dos apps do próprio Hub, por uma ligação só entre o Hub e cada app, dentro do seu computador: a imagem das
+  janelas deles, para mostrá-las no VR, e se o clique caiu num campo de texto, para abrir o teclado. Pela mesma
+  ligação o Hub manda ao app os seus cliques e o que você digita no teclado do Hub.
 - A área de transferência, só quando você aperta a tecla Colar do teclado do Hub.
-- Quando você clica numa janela de app, o Hub pergunta ao Windows se o clique caiu num campo de texto, para abrir
-  o teclado, sem ler o que está escrito.
 Fora o que está no item 2, nada disso é gravado, e nada é enviado.
 
 4. OS APPS
@@ -124,11 +124,11 @@ These files never leave your computer. Deleting the folder deletes everything.
 
 3. WHAT THE HUB READS WHILE RUNNING
 - From SteamVR: the position of the headset and controllers, the buttons and the batteries.
-- From Windows: processor, memory and graphics card usage, and the image of the windows of the Hub's own apps,
-  to show them in VR.
+- From Windows: processor, memory and graphics card usage.
+- From the Hub's own apps, through a link only between the Hub and each app, inside your computer: the image of
+  their windows, to show them in VR, and whether a click landed on a text field, to open the keyboard. Through the
+  same link the Hub sends the app your clicks and what you type on the Hub's keyboard.
 - The clipboard, only when you press the Paste key on the Hub's keyboard.
-- When you click on an app window, the Hub asks Windows whether the click landed on a text field, to open the
-  keyboard, without reading what is written there.
 Apart from what is listed in item 2, none of this is stored, and nothing is sent.
 
 4. THE APPS
