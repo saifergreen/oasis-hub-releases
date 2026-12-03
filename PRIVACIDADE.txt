@@ -1,5 +1,5 @@
 ﻿AVISO DE PRIVACIDADE DO OASIS HUB
-Versão de 2 de dezembro de 2026.
+Versão de 3 de dezembro de 2026.
 
 Resumo: o OASIS Hub e os apps dele não têm cadastro, anúncios nem medição de uso, e não enviam dados seus para o
 autor. O que eles guardam fica no seu computador. Só o Vox envia algo para fora: o texto das falas vai para o
@@ -79,8 +79,6 @@ Fora o que está no item 2, nada disso é gravado, e nada é enviado.
     pode ter os nomes dos seus aparelhos de áudio e as palavras do seu vocabulário. O modelo de voz fica em
     %USERPROFILE%\.cache\huggingface (uns 1,6 GB), e as bibliotecas da NVIDIA, em %LOCALAPPDATA%\Vox.
   A Anthropic e a Groq tratam o que recebem pelas políticas de privacidade delas.
-O Vox mostra a tela dele com o WebView2, um componente do Windows feito pela Microsoft, que segue a política de
-privacidade da Microsoft.
 
 5. SEUS DIREITOS
 A lei brasileira de proteção de dados (LGPD, Lei 13.709/2018) dá a você o direito de saber, corrigir e apagar os
@@ -98,7 +96,7 @@ Contato: servidor OASIS VRChat BR no Discord (https://discord.gg/b8RZ65ZDn5).
 
 
 OASIS HUB PRIVACY NOTICE (ENGLISH TRANSLATION)
-Version of December 2, 2026.
+Version of December 3, 2026.
 
 Summary: OASIS Hub and its apps have no accounts, no ads and no usage tracking, and they do not send your data
 to the author. What they store stays on your computer. Only Vox sends anything out: the text of what is said goes
@@ -179,8 +177,6 @@ Apart from what is listed in item 2, none of this is stored, and nothing is sent
     model is kept in %USERPROFILE%\.cache\huggingface (about 1.6 GB), and the NVIDIA libraries in
     %LOCALAPPDATA%\Vox.
   Anthropic and Groq handle what they receive under their own privacy policies.
-Vox shows its screen with WebView2, a Windows component made by Microsoft, which follows Microsoft's privacy
-policy.
 
 5. YOUR RIGHTS
 The Brazilian data protection law (LGPD, Law 13,709/2018) gives you the right to know, correct and delete the
