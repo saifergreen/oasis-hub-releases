@@ -1,5 +1,5 @@
 ﻿AVISO DE PRIVACIDADE DO OASIS HUB
-Versão de 3 de dezembro de 2026.
+Versão de 5 de dezembro de 2026.
 
 Resumo: o OASIS Hub e os apps dele não têm cadastro, anúncios nem medição de uso, e não enviam dados seus para o
 autor. O que eles guardam fica no seu computador. Só o Vox envia algo para fora: o texto das falas vai para o
@@ -26,7 +26,8 @@ Na pasta %APPDATA%\OASIS Hub:
 Esses arquivos não saem do seu computador. Apagar a pasta apaga tudo.
 
 3. O QUE O HUB LÊ ENQUANTO FUNCIONA
-- Do SteamVR: a posição do óculos e dos controles, os botões e as baterias.
+- Do SteamVR: a posição do óculos e dos controles, os botões, as baterias e se o jogo aberto é o VRChat (o Hub só
+  aparece com o VRChat aberto). O nome de outro jogo não é guardado.
 - Do Windows: o uso do processador, da memória e da placa de vídeo.
 - Dos apps do próprio Hub, por uma ligação só entre o Hub e cada app, dentro do seu computador: a imagem das
   janelas deles, para mostrá-las no VR, e se o clique caiu num campo de texto, para abrir o teclado. Pela mesma
@@ -45,7 +46,9 @@ Fora o que está no item 2, nada disso é gravado, e nada é enviado.
   apaga também o de %LOCALAPPDATA%\Morph. Até você abrir uma dessas versões, eles continuam lá, só no seu
   computador.
 - Glide: não envia nada pela internet. Ele conversa só com o SteamVR e com o OASIS Hub, no próprio computador.
-  Guarda em %APPDATA%\Glide as suas escolhas, o log da sessão atual e o da anterior e os arquivos que o SteamVR
+  Lê os botões dos controles que você usa para arrastar e resetar; para você escolher outro, lê todos os botões
+  e os toques dos dedos, só enquanto a página de trocar o botão está aberta. Guarda em %APPDATA%\Glide as suas
+  escolhas (entre elas esses botões), o log da sessão atual e o da anterior e os arquivos que o SteamVR
   usa para reconhecer o app e os botões. Dois desses arquivos têm caminhos de pastas do computador (a do Glide e
   a dos dados dele), que incluem o seu nome de usuário do Windows. Os logs não guardam esse nome.
 - Holo: não envia nada pela internet. Ele mostra as suas telas no VR e manda os cliques e as teclas ao Windows.
@@ -96,7 +99,7 @@ Contato: servidor OASIS VRChat BR no Discord (https://discord.gg/b8RZ65ZDn5).
 
 
 OASIS HUB PRIVACY NOTICE (ENGLISH TRANSLATION)
-Version of December 3, 2026.
+Version of December 5, 2026.
 
 Summary: OASIS Hub and its apps have no accounts, no ads and no usage tracking, and they do not send your data
 to the author. What they store stays on your computer. Only Vox sends anything out: the text of what is said goes
@@ -123,7 +126,8 @@ In the folder %APPDATA%\OASIS Hub:
 These files never leave your computer. Deleting the folder deletes everything.
 
 3. WHAT THE HUB READS WHILE RUNNING
-- From SteamVR: the position of the headset and controllers, the buttons and the batteries.
+- From SteamVR: the position of the headset and controllers, the buttons, the batteries and whether the open
+  game is VRChat (the Hub only shows up with VRChat open). The name of any other game is not stored.
 - From Windows: processor, memory and graphics card usage.
 - From the Hub's own apps, through a link only between the Hub and each app, inside your computer: the image of
   their windows, to show them in VR, and whether a click landed on a text field, to open the keyboard. Through the
@@ -142,7 +146,9 @@ Apart from what is listed in item 2, none of this is stored, and nothing is sent
   deletes the one in %LOCALAPPDATA%\Morph. Until you open one of those versions, they stay there, only on your
   computer.
 - Glide: sends nothing over the internet. It only talks to SteamVR and to OASIS Hub, on your own computer. It
-  stores your choices, the log of the current and the previous session and the files SteamVR uses to recognize
+  reads the controller buttons you use to drag and to reset; for you to pick another one, it reads all buttons
+  and finger touches, only while the page to change the button is open. It stores your choices (those buttons
+  among them), the log of the current and the previous session and the files SteamVR uses to recognize
   the app and its buttons in %APPDATA%\Glide. Two of those files have paths of folders on the computer (Glide's
   folder and its data folder), which include your Windows user name. The logs do not store that name.
 - Holo: sends nothing over the internet. It shows your screens in VR and sends clicks and keys to Windows. The
