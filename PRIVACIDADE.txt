@@ -1,9 +1,8 @@
 ﻿AVISO DE PRIVACIDADE DO OASIS HUB
-Versão de 5 de dezembro de 2026.
+Versão de 7 de dezembro de 2026.
 
 Resumo: o OASIS Hub e os apps dele não têm cadastro, anúncios nem medição de uso, e não enviam dados seus para o
-autor. O que eles guardam fica no seu computador. Só o Vox envia algo para fora: o texto das falas vai para o
-serviço de tradução que você mesmo configura, com a sua chave (item 4).
+autor. O que eles guardam fica no seu computador, e nenhum deles envia dados seus pela internet.
 
 1. O QUE O HUB ENVIA PELA INTERNET
 O Hub só se conecta ao GitHub (github.com), e só para isto:
@@ -31,7 +30,9 @@ Esses arquivos não saem do seu computador. Apagar a pasta apaga tudo.
 - Do Windows: o uso do processador, da memória e da placa de vídeo.
 - Dos apps do próprio Hub, por uma ligação só entre o Hub e cada app, dentro do seu computador: a imagem das
   janelas deles, para mostrá-las no VR, e se o clique caiu num campo de texto, para abrir o teclado. Pela mesma
-  ligação o Hub manda ao app os seus cliques e o que você digita no teclado do Hub.
+  ligação o Hub manda ao app os seus cliques e o que você digita no teclado do Hub. Ao app que pede, manda também
+  as baterias e o uso do PC que o Painel mostra, e repassa o aviso de um app que está escrevendo no chatbox do
+  VRChat, para os dois não escreverem por cima um do outro.
 - A área de transferência, só quando você aperta a tecla Colar do teclado do Hub.
 Fora o que está no item 2, nada disso é gravado, e nada é enviado.
 
@@ -61,33 +62,11 @@ Fora o que está no item 2, nada disso é gravado, e nada é enviado.
   Holo e do Windows, as placas de vídeo, os monitores, o desempenho dele (tempos e uso do processador) e os
   erros. Esse arquivo não guarda a imagem das telas, o que você digita, onde você clica, o que você copia, nem o
   nome de outros programas ou janelas.
-- Vox: é o único app que envia dados seus pela internet, e só para serviços que você mesmo configura, com as
-  suas contas e as suas chaves. O autor do Vox não recebe nada.
-  - Para traduzir, o texto das falas vai para o Claude, da Anthropic (api.anthropic.com): as suas falas, as das
-    pessoas que você ouve (com "traduzir os outros" ligado, que é o padrão), o que você digita na janela do Vox e
-    o seu vocabulário.
-  - A voz vira texto no seu computador. O áudio só sai dele se você escolher a transcrição na nuvem: aí o áudio
-    de cada fala, a sua e a das pessoas que você ouve, vai para a Groq (api.groq.com), junto com o seu
-    vocabulário. Ao abrir, o Vox manda também um segundo de silêncio, para conferir a chave.
-  - Ele baixa o modelo de voz do Hugging Face (huggingface.co) e confere, toda vez que abre, se existe versão
-    nova do modelo. Com placa NVIDIA, baixa uma vez bibliotecas da NVIDIA do PyPI (pypi.org). Nesses pedidos não
-    vai nenhum dado seu.
-  - Com "traduzir os outros" ligado, o Vox ouve tudo o que toca no seu fone, não só o jogo. O áudio não é gravado
-    em disco, e as falas e as legendas somem quando você fecha o Vox.
-  - Para avisar quando o VRChat está fechado ou com o OSC desligado, ele olha na lista de programas abertos se o
-    VRChat está aberto, só pelo nome, e pergunta ao VRChat, no próprio computador, se o OSC está ligado. A
-    resposta traz o avatar em uso, mas o Vox só vê se ela veio, sem guardar nada.
-  - Guarda em %APPDATA%\Vox as suas escolhas, o vocabulário, as chaves (cifradas pelo Windows, só para o seu
-    usuário), números de uso por dia, sem nenhum texto, e o log da sessão atual e da anterior, sem falas. O log
-    pode ter os nomes dos seus aparelhos de áudio e as palavras do seu vocabulário. O modelo de voz fica em
-    %USERPROFILE%\.cache\huggingface (uns 1,6 GB), e as bibliotecas da NVIDIA, em %LOCALAPPDATA%\Vox.
-  A Anthropic e a Groq tratam o que recebem pelas políticas de privacidade delas.
 
 5. SEUS DIREITOS
 A lei brasileira de proteção de dados (LGPD, Lei 13.709/2018) dá a você o direito de saber, corrigir e apagar os
 dados que alguém guarda sobre você. O autor do Hub não recebe nem guarda dados seus. Tudo o que o Hub e os apps
-guardam está no seu computador, sob o seu controle, nas pastas citadas acima. O que o Vox envia à Anthropic ou à
-Groq vai pela sua conta nesses serviços, e é com eles que você consulta ou apaga esses dados.
+guardam está no seu computador, sob o seu controle, nas pastas citadas acima.
 
 6. MUDANÇAS E CONTATO
 Se uma versão nova mudar o que o Hub ou um app guarda ou envia, este aviso muda junto. A versão mais nova fica em
@@ -99,11 +78,10 @@ Contato: servidor OASIS VRChat BR no Discord (https://discord.gg/b8RZ65ZDn5).
 
 
 OASIS HUB PRIVACY NOTICE (ENGLISH TRANSLATION)
-Version of December 5, 2026.
+Version of December 7, 2026.
 
 Summary: OASIS Hub and its apps have no accounts, no ads and no usage tracking, and they do not send your data
-to the author. What they store stays on your computer. Only Vox sends anything out: the text of what is said goes
-to the translation service you set up yourself, with your own key (item 4).
+to the author. What they store stays on your computer, and none of them sends your data over the internet.
 
 1. WHAT THE HUB SENDS OVER THE INTERNET
 The Hub only connects to GitHub (github.com), and only to:
@@ -131,7 +109,9 @@ These files never leave your computer. Deleting the folder deletes everything.
 - From Windows: processor, memory and graphics card usage.
 - From the Hub's own apps, through a link only between the Hub and each app, inside your computer: the image of
   their windows, to show them in VR, and whether a click landed on a text field, to open the keyboard. Through the
-  same link the Hub sends the app your clicks and what you type on the Hub's keyboard.
+  same link the Hub sends the app your clicks and what you type on the Hub's keyboard. To an app that asks, it
+  also sends the batteries and the PC usage the Panel shows, and passes on the notice of an app that is writing in
+  the VRChat chatbox, so the two do not write over each other.
 - The clipboard, only when you press the Paste key on the Hub's keyboard.
 Apart from what is listed in item 2, none of this is stored, and nothing is sent.
 
@@ -161,34 +141,11 @@ Apart from what is listed in item 2, none of this is stored, and nothing is sent
   information: the Holo and Windows versions, the graphics cards, the monitors, its performance (timings and
   processor use) and the errors. That file does not store the image of the screens, what you type, where you
   click, what you copy, or the names of other programs or windows.
-- Vox: the only app that sends your data over the internet, and only to services you set up yourself, with your
-  own accounts and keys. The author of Vox receives nothing.
-  - To translate, the text of what is said goes to Claude, by Anthropic (api.anthropic.com): what you say, what
-    the people you hear say (with "translate others" on, which is the default), what you type in the Vox window
-    and your vocabulary.
-  - Voice is turned into text on your computer. Audio only leaves it if you choose cloud transcription: then the
-    audio of each utterance, yours and that of the people you hear, goes to Groq (api.groq.com), along with your
-    vocabulary. When it opens, Vox also sends one second of silence, to check the key.
-  - It downloads the voice model from Hugging Face (huggingface.co) and checks, every time it opens, whether
-    there is a new version of the model. With an NVIDIA card, it downloads NVIDIA libraries from PyPI (pypi.org)
-    once. None of your data goes in these requests.
-  - With "translate others" on, Vox listens to everything that plays in your headphones, not only the game.
-    Audio is never saved to disk, and the utterances and captions are gone when you close Vox.
-  - To warn you when VRChat is closed or has OSC turned off, it checks the list of open programs to see whether
-    VRChat is open, by name only, and asks VRChat, on your own computer, whether OSC is on. The answer includes
-    the avatar in use, but Vox only checks that it came, storing nothing.
-  - It stores your choices, the vocabulary, the keys (encrypted by Windows, for your user only), daily usage
-    numbers, with no text, and the log of the current and the previous session, with no utterances, in
-    %APPDATA%\Vox. The log may have the names of your audio devices and the words of your vocabulary. The voice
-    model is kept in %USERPROFILE%\.cache\huggingface (about 1.6 GB), and the NVIDIA libraries in
-    %LOCALAPPDATA%\Vox.
-  Anthropic and Groq handle what they receive under their own privacy policies.
 
 5. YOUR RIGHTS
 The Brazilian data protection law (LGPD, Law 13,709/2018) gives you the right to know, correct and delete the
 data someone holds about you. The Hub's author does not receive or hold your data. Everything the Hub and the
-apps store is on your computer, under your control, in the folders listed above. What Vox sends to Anthropic or
-Groq goes through your account with those services, and they are the ones you ask to see or delete that data.
+apps store is on your computer, under your control, in the folders listed above.
 
 6. CHANGES AND CONTACT
 If a new version changes what the Hub or an app stores or sends, this notice changes with it. The latest version
