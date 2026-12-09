@@ -1,5 +1,5 @@
 ﻿AVISO DE PRIVACIDADE DO OASIS HUB
-Versão de 7 de dezembro de 2026.
+Versão de 8 de dezembro de 2026.
 
 Resumo: o OASIS Hub e os apps dele não têm cadastro, anúncios nem medição de uso, e não enviam dados seus para o
 autor. O que eles guardam fica no seu computador, e nenhum deles envia dados seus pela internet.
@@ -31,8 +31,8 @@ Esses arquivos não saem do seu computador. Apagar a pasta apaga tudo.
 - Dos apps do próprio Hub, por uma ligação só entre o Hub e cada app, dentro do seu computador: a imagem das
   janelas deles, para mostrá-las no VR, e se o clique caiu num campo de texto, para abrir o teclado. Pela mesma
   ligação o Hub manda ao app os seus cliques e o que você digita no teclado do Hub. Ao app que pede, manda também
-  as baterias e o uso do PC que o Painel mostra, e repassa o aviso de um app que está escrevendo no chatbox do
-  VRChat, para os dois não escreverem por cima um do outro.
+  as baterias do óculos e dos controles e o uso do PC, e repassa o aviso de um app que está escrevendo no chatbox
+  do VRChat, para os dois não escreverem por cima um do outro.
 - A área de transferência, só quando você aperta a tecla Colar do teclado do Hub.
 Fora o que está no item 2, nada disso é gravado, e nada é enviado.
 
@@ -78,7 +78,7 @@ Contato: servidor OASIS VRChat BR no Discord (https://discord.gg/b8RZ65ZDn5).
 
 
 OASIS HUB PRIVACY NOTICE (ENGLISH TRANSLATION)
-Version of December 7, 2026.
+Version of December 8, 2026.
 
 Summary: OASIS Hub and its apps have no accounts, no ads and no usage tracking, and they do not send your data
 to the author. What they store stays on your computer, and none of them sends your data over the internet.
@@ -110,8 +110,8 @@ These files never leave your computer. Deleting the folder deletes everything.
 - From the Hub's own apps, through a link only between the Hub and each app, inside your computer: the image of
   their windows, to show them in VR, and whether a click landed on a text field, to open the keyboard. Through the
   same link the Hub sends the app your clicks and what you type on the Hub's keyboard. To an app that asks, it
-  also sends the batteries and the PC usage the Panel shows, and passes on the notice of an app that is writing in
-  the VRChat chatbox, so the two do not write over each other.
+  also sends the headset and controller batteries and the PC usage, and passes on the notice of an app that is
+  writing in the VRChat chatbox, so the two do not write over each other.
 - The clipboard, only when you press the Paste key on the Hub's keyboard.
 Apart from what is listed in item 2, none of this is stored, and nothing is sent.
 
