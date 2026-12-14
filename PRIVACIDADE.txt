@@ -1,8 +1,9 @@
 ﻿AVISO DE PRIVACIDADE DO OASIS HUB
-Versão de 8 de dezembro de 2026.
+Versão de 13 de dezembro de 2026.
 
 Resumo: o OASIS Hub e os apps dele não têm cadastro, anúncios nem medição de uso, e não enviam dados seus para o
-autor. O que eles guardam fica no seu computador, e nenhum deles envia dados seus pela internet.
+autor. O que eles guardam fica no seu computador. Só o Flare, com o módulo Clima ligado, envia algo seu pela
+internet: a cidade escolhida, para um serviço de previsão do tempo (item 4).
 
 1. O QUE O HUB ENVIA PELA INTERNET
 O Hub só se conecta ao GitHub (github.com), e só para isto:
@@ -62,6 +63,18 @@ Fora o que está no item 2, nada disso é gravado, e nada é enviado.
   Holo e do Windows, as placas de vídeo, os monitores, o desempenho dele (tempos e uso do processador) e os
   erros. Esse arquivo não guarda a imagem das telas, o que você digita, onde você clica, o que você copia, nem o
   nome de outros programas ou janelas.
+- Flare: só o módulo Clima usa a internet, e só com o Open-Meteo, um serviço de tempo sem cadastro. Ao procurar a
+  cidade, vão o nome que você escreveu e o idioma. Depois, a cada 15 minutos, vão as coordenadas da cidade
+  escolhida. Como em qualquer site, o Open-Meteo vê o seu IP. Fora isso, o Flare escreve no chatbox do VRChat pelo
+  OSC, dentro do computador, e pergunta ao VRChat se você está AFK. Só com o módulo de cada um ligado, ele lê: a
+  música que toca no Windows (título e artista), o log do VRChat para o Radar (o mundo, as pessoas da instância, o
+  dono e quem entra e sai), o sensor de batimentos pelo Bluetooth e, na lista de programas abertos, desde quando o
+  VRChat está aberto. A bateria e o uso do PC vêm do Hub. O que vai para o chatbox todos no mundo veem, e você
+  escolhe cada parte. Guarda em %APPDATA%\Flare o config.json com as suas escolhas: os módulos e a ordem, as
+  frases, os emojis, a cidade escolhida com as coordenadas, o sensor escolhido com o endereço Bluetooth e o nome
+  que ele anuncia, e a sua predefinição. Guarda também o log da sessão atual e o da anterior. O log não guarda o
+  que você escreve, o título da música, a cidade, nomes de mundos e de pessoas, o endereço do sensor nem o seu
+  nome de usuário do Windows.
 
 5. SEUS DIREITOS
 A lei brasileira de proteção de dados (LGPD, Lei 13.709/2018) dá a você o direito de saber, corrigir e apagar os
@@ -78,10 +91,11 @@ Contato: servidor OASIS VRChat BR no Discord (https://discord.gg/b8RZ65ZDn5).
 
 
 OASIS HUB PRIVACY NOTICE (ENGLISH TRANSLATION)
-Version of December 8, 2026.
+Version of December 13, 2026.
 
-Summary: OASIS Hub and its apps have no accounts, no ads and no usage tracking, and they do not send your data
-to the author. What they store stays on your computer, and none of them sends your data over the internet.
+Summary: OASIS Hub and its apps have no accounts, no ads and no usage tracking, and they do not send your data to
+the author. What they store stays on your computer. Only Flare, with the Weather module on, sends something of
+yours over the internet: the chosen city, to a weather forecast service (item 4).
 
 1. WHAT THE HUB SENDS OVER THE INTERNET
 The Hub only connects to GitHub (github.com), and only to:
@@ -141,6 +155,18 @@ Apart from what is listed in item 2, none of this is stored, and nothing is sent
   information: the Holo and Windows versions, the graphics cards, the monitors, its performance (timings and
   processor use) and the errors. That file does not store the image of the screens, what you type, where you
   click, what you copy, or the names of other programs or windows.
+- Flare: only the Weather module uses the internet, and only with Open-Meteo, a weather service with no sign-up.
+  When you search for a city, the name you typed and the language are sent. After that, every 15 minutes, the
+  coordinates of the chosen city are sent. Like any website, Open-Meteo sees your IP address. Apart from that,
+  Flare writes to the VRChat chatbox through OSC, inside your computer, and asks VRChat whether you are AFK. Only
+  with each module turned on, it reads: the music playing in Windows (title and artist), the VRChat log for the
+  Radar (the world, the people in the instance, the owner and who joins and leaves), the heart rate sensor over
+  Bluetooth and, from the list of open programs, since when VRChat has been open. Battery and PC usage come from
+  the Hub. Everyone in the world sees what goes to the chatbox, and you choose each part. It keeps in
+  %APPDATA%\Flare the config.json with your choices: the modules and their order, the phrases, the emojis, the
+  chosen city with its coordinates, the chosen sensor with its Bluetooth address and the name it announces, and
+  your preset. It also keeps the log of the current session and of the previous one. The log does not keep what
+  you type, the song title, the city, names of worlds or people, the sensor address or your Windows user name.
 
 5. YOUR RIGHTS
 The Brazilian data protection law (LGPD, Law 13,709/2018) gives you the right to know, correct and delete the
