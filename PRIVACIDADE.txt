@@ -1,5 +1,5 @@
 ﻿AVISO DE PRIVACIDADE DO OASIS HUB
-Versão de 13 de dezembro de 2026.
+Versão de 25 de dezembro de 2026.
 
 Resumo: o OASIS Hub e os apps dele não têm cadastro, anúncios nem medição de uso, e não enviam dados seus para o
 autor. O que eles guardam fica no seu computador. Só o Flare, com o módulo Clima ligado, envia algo seu pela
@@ -21,14 +21,16 @@ Na pasta %APPDATA%\OASIS Hub:
 - janelas.json: o tamanho de cada janela no VR.
 - bateria.json: quanto tempo dura a bateria do seu óculos, separado pelo número de série do óculos.
 - log.txt: o que o Hub fez (abriu, atualizou, erros, quando um app fechou), para achar problemas. Ao abrir, ele
-  anota também a versão do Windows, o tamanho e a escala dos monitores e o nome das placas de vídeo. Ele não
-  guarda o que você digita ou cola, nem chaves, nem o seu nome de usuário do Windows.
+  anota também a versão do Windows, o tamanho e a escala dos monitores, o nome das placas de vídeo e o nome do
+  programa que abriu o Hub. Ele não guarda o que você digita ou cola, nem chaves, nem o seu nome de usuário do
+  Windows.
 Esses arquivos não saem do seu computador. Apagar a pasta apaga tudo.
 
 3. O QUE O HUB LÊ ENQUANTO FUNCIONA
 - Do SteamVR: a posição do óculos e dos controles, os botões, as baterias e se o jogo aberto é o VRChat (o Hub só
   aparece com o VRChat aberto). O nome de outro jogo não é guardado.
-- Do Windows: o uso do processador, da memória e da placa de vídeo.
+- Do Windows: o uso do processador, da memória e da placa de vídeo, e a lista de programas abertos, para saber
+  quais apps do Hub estão abertos e se o SteamVR está aberto.
 - Dos apps do próprio Hub, por uma ligação só entre o Hub e cada app, dentro do seu computador: a imagem das
   janelas deles, para mostrá-las no VR, e se o clique caiu num campo de texto, para abrir o teclado. Pela mesma
   ligação o Hub manda ao app os seus cliques e o que você digita no teclado do Hub. Ao app que pede, manda também
@@ -52,7 +54,9 @@ Fora o que está no item 2, nada disso é gravado, e nada é enviado.
   e os toques dos dedos, só enquanto a página de trocar o botão está aberta. Guarda em %APPDATA%\Glide as suas
   escolhas (entre elas esses botões), o log da sessão atual e o da anterior e os arquivos que o SteamVR
   usa para reconhecer o app e os botões. Dois desses arquivos têm caminhos de pastas do computador (a do Glide e
-  a dos dados dele), que incluem o seu nome de usuário do Windows. Os logs não guardam esse nome.
+  a dos dados dele), que incluem o seu nome de usuário do Windows. Os logs não guardam esse nome. Se estiver
+  aberto como administrador, ele procura o SteamVR na lista de programas abertos, uma vez, para ver se o SteamVR
+  também está como administrador, sem guardar a lista.
 - Holo: não envia nada pela internet. Ele mostra as suas telas no VR e manda os cliques e as teclas ao Windows.
   A imagem das telas e o que você digita ficam só na memória, enquanto ele está aberto, e não são gravados. Para
   abrir o teclado sozinho, ele pergunta ao Windows se o clique caiu num campo de texto, sem ler o que está
@@ -91,7 +95,7 @@ Contato: servidor OASIS VRChat BR no Discord (https://discord.gg/b8RZ65ZDn5).
 
 
 OASIS HUB PRIVACY NOTICE (ENGLISH TRANSLATION)
-Version of December 13, 2026.
+Version of December 25, 2026.
 
 Summary: OASIS Hub and its apps have no accounts, no ads and no usage tracking, and they do not send your data to
 the author. What they store stays on your computer. Only Flare, with the Weather module on, sends something of
@@ -113,14 +117,16 @@ In the folder %APPDATA%\OASIS Hub:
 - janelas.json: the size of each window in VR.
 - bateria.json: how long your headset's battery lasts, keyed by the headset's serial number.
 - log.txt: what the Hub did (opened, updated, errors, when an app closed), to find problems. When it opens, it
-  also notes the Windows version, the size and scale of the monitors and the names of the graphics cards. It
-  does not store what you type or paste, keys, or your Windows user name.
+  also notes the Windows version, the size and scale of the monitors, the names of the graphics cards and the
+  name of the program that opened the Hub. It does not store what you type or paste, keys, or your Windows user
+  name.
 These files never leave your computer. Deleting the folder deletes everything.
 
 3. WHAT THE HUB READS WHILE RUNNING
 - From SteamVR: the position of the headset and controllers, the buttons, the batteries and whether the open
   game is VRChat (the Hub only shows up with VRChat open). The name of any other game is not stored.
-- From Windows: processor, memory and graphics card usage.
+- From Windows: processor, memory and graphics card usage, and the list of open programs, to know which of the
+  Hub's apps are open and whether SteamVR is open.
 - From the Hub's own apps, through a link only between the Hub and each app, inside your computer: the image of
   their windows, to show them in VR, and whether a click landed on a text field, to open the keyboard. Through the
   same link the Hub sends the app your clicks and what you type on the Hub's keyboard. To an app that asks, it
@@ -144,7 +150,9 @@ Apart from what is listed in item 2, none of this is stored, and nothing is sent
   and finger touches, only while the page to change the button is open. It stores your choices (those buttons
   among them), the log of the current and the previous session and the files SteamVR uses to recognize
   the app and its buttons in %APPDATA%\Glide. Two of those files have paths of folders on the computer (Glide's
-  folder and its data folder), which include your Windows user name. The logs do not store that name.
+  folder and its data folder), which include your Windows user name. The logs do not store that name. If it is
+  running as administrator, it looks for SteamVR in the list of open programs, once, to see whether SteamVR is
+  also running as administrator, without storing the list.
 - Holo: sends nothing over the internet. It shows your screens in VR and sends clicks and keys to Windows. The
   image of the screens and what you type stay only in memory, while it is open, and are not stored. To open the
   keyboard by itself, it asks Windows whether the click landed on a text field, without reading what is written
