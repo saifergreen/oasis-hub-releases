@@ -1,5 +1,5 @@
 ﻿AVISO DE PRIVACIDADE DO OASIS HUB
-Versão de 25 de dezembro de 2026.
+Versão de 27 de dezembro de 2026.
 
 Resumo: o OASIS Hub e os apps dele não têm cadastro, anúncios nem medição de uso, e não enviam dados seus para o
 autor. O que eles guardam fica no seu computador. Só o Flare, com o módulo Clima ligado, envia algo seu pela
@@ -57,16 +57,17 @@ Fora o que está no item 2, nada disso é gravado, e nada é enviado.
   a dos dados dele), que incluem o seu nome de usuário do Windows. Os logs não guardam esse nome. Se estiver
   aberto como administrador, ele procura o SteamVR na lista de programas abertos, uma vez, para ver se o SteamVR
   também está como administrador, sem guardar a lista.
-- Holo: não envia nada pela internet. Ele mostra as suas telas no VR e manda os cliques e as teclas ao Windows.
-  A imagem das telas e o que você digita ficam só na memória, enquanto ele está aberto, e não são gravados. Para
-  abrir o teclado sozinho, ele pergunta ao Windows se o clique caiu num campo de texto, sem ler o que está
-  escrito. Para avisar quando o Windows não deixa ele controlar o PC (um programa aberto como administrador), ele
-  pergunta ao Windows o nível de permissão do programa da janela debaixo do laser e da janela em primeiro plano,
-  sem ler nada do que elas mostram. Guarda em %APPDATA%\Holo onde fica o teclado em cada tela, o tamanho dele e
-  se estava aberto, e um arquivo de diagnóstico, para achar problemas, com informações técnicas: as versões do
-  Holo e do Windows, as placas de vídeo, os monitores, o desempenho dele (tempos e uso do processador) e os
-  erros. Esse arquivo não guarda a imagem das telas, o que você digita, onde você clica, o que você copia, nem o
-  nome de outros programas ou janelas.
+- Holo: não envia nada pela internet. Ele mostra as suas telas no VR e manda os cliques e as teclas ao Windows. A
+  imagem das telas e o que você digita ficam só na memória, enquanto ele está aberto, e não são gravados. Para abrir
+  o teclado sozinho, ele pergunta ao Windows se o clique caiu num campo de texto, sem ler o que está escrito. Para
+  arrastar uma janela pelo cabeçalho, ele pergunta a ela se o ponto onde você apertou o gatilho é o cabeçalho, sem
+  ler o título nem o que ela mostra. Para avisar quando o Windows não deixa ele controlar o PC (um programa aberto
+  como administrador), ele pergunta ao Windows o nível de permissão do programa da janela debaixo do laser e da
+  janela em primeiro plano, sem ler nada do que elas mostram. Guarda em %APPDATA%\Holo onde fica o teclado em cada
+  tela, o tamanho dele e se estava aberto, e um arquivo de diagnóstico, para achar problemas, com informações
+  técnicas: as versões do Holo e do Windows, as placas de vídeo, os monitores, o desempenho dele (tempos e uso do
+  processador) e os erros. Esse arquivo não guarda a imagem das telas, o que você digita, onde você clica, o que você
+  copia, nem o nome de outros programas ou janelas.
 - Flare: só o módulo Clima usa a internet, e só com o Open-Meteo, um serviço de tempo sem cadastro. Ao procurar a
   cidade, vão o nome que você escreveu e o idioma. Depois, a cada 15 minutos, vão as coordenadas da cidade
   escolhida. Como em qualquer site, o Open-Meteo vê o seu IP. Fora isso, o Flare escreve no chatbox do VRChat pelo
@@ -95,7 +96,7 @@ Contato: servidor OASIS VRChat BR no Discord (https://discord.gg/b8RZ65ZDn5).
 
 
 OASIS HUB PRIVACY NOTICE (ENGLISH TRANSLATION)
-Version of December 25, 2026.
+Version of December 27, 2026.
 
 Summary: OASIS Hub and its apps have no accounts, no ads and no usage tracking, and they do not send your data to
 the author. What they store stays on your computer. Only Flare, with the Weather module on, sends something of
@@ -153,15 +154,16 @@ Apart from what is listed in item 2, none of this is stored, and nothing is sent
   folder and its data folder), which include your Windows user name. The logs do not store that name. If it is
   running as administrator, it looks for SteamVR in the list of open programs, once, to see whether SteamVR is
   also running as administrator, without storing the list.
-- Holo: sends nothing over the internet. It shows your screens in VR and sends clicks and keys to Windows. The
-  image of the screens and what you type stay only in memory, while it is open, and are not stored. To open the
-  keyboard by itself, it asks Windows whether the click landed on a text field, without reading what is written
-  there. To warn you when Windows does not let it control the PC (a program opened as administrator), it asks
-  Windows the permission level of the program of the window under the laser and of the window in the
-  foreground, without reading anything they show. It stores in %APPDATA%\Holo where the keyboard sits on each
-  screen, its size and whether it was open, and a diagnostic file, to find problems, with technical
-  information: the Holo and Windows versions, the graphics cards, the monitors, its performance (timings and
-  processor use) and the errors. That file does not store the image of the screens, what you type, where you
+- Holo: sends nothing over the internet. It shows your screens in VR and sends clicks and keys to Windows. The image
+  of the screens and what you type stay only in memory, while it is open, and are not stored. To open the keyboard by
+  itself, it asks Windows whether the click landed on a text field, without reading what is written there. To drag a
+  window by its title bar, it asks the window whether the point where you pulled the trigger is the title bar,
+  without reading the title or what the window shows. To warn you when Windows does not let it control the PC (a
+  program opened as administrator), it asks Windows the permission level of the program of the window under the laser
+  and of the window in the foreground, without reading anything they show. It stores in %APPDATA%\Holo where the
+  keyboard sits on each screen, its size and whether it was open, and a diagnostic file, to find problems, with
+  technical information: the Holo and Windows versions, the graphics cards, the monitors, its performance (timings
+  and processor use) and the errors. That file does not store the image of the screens, what you type, where you
   click, what you copy, or the names of other programs or windows.
 - Flare: only the Weather module uses the internet, and only with Open-Meteo, a weather service with no sign-up.
   When you search for a city, the name you typed and the language are sent. After that, every 15 minutes, the
