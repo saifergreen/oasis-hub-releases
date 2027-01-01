@@ -1,5 +1,5 @@
 ﻿AVISO DE PRIVACIDADE DO OASIS HUB
-Versão de 27 de dezembro de 2026.
+Versão de 31 de dezembro de 2026.
 
 Resumo: o OASIS Hub e os apps dele não têm cadastro, anúncios nem medição de uso, e não enviam dados seus para o
 autor. O que eles guardam fica no seu computador. Só o Flare, com o módulo Clima ligado, envia algo seu pela
@@ -25,6 +25,10 @@ Na pasta %APPDATA%\OASIS Hub:
   programa que abriu o Hub. Ele não guarda o que você digita ou cola, nem chaves, nem o seu nome de usuário do
   Windows.
 Esses arquivos não saem do seu computador. Apagar a pasta apaga tudo.
+O botão Salvar do log, na aba Desempenho da engrenagem, junta os logs do Hub e dos apps num arquivo só na Área de
+Trabalho, o OASIS-Hub-log.txt, para você mandar a quem for te ajudar. O que o log de cada app guarda está no item
+4. Nesse arquivo, a pasta do seu usuário do Windows aparece sem o seu nome. O Hub não envia o arquivo para ninguém,
+e quem apaga ele é você.
 
 3. O QUE O HUB LÊ ENQUANTO FUNCIONA
 - Do SteamVR: a posição do óculos e dos controles, os botões, as baterias e se o jogo aberto é o VRChat (o Hub só
@@ -96,7 +100,7 @@ Contato: servidor OASIS VRChat BR no Discord (https://discord.gg/b8RZ65ZDn5).
 
 
 OASIS HUB PRIVACY NOTICE (ENGLISH TRANSLATION)
-Version of December 27, 2026.
+Version of December 31, 2026.
 
 Summary: OASIS Hub and its apps have no accounts, no ads and no usage tracking, and they do not send your data to
 the author. What they store stays on your computer. Only Flare, with the Weather module on, sends something of
@@ -122,6 +126,10 @@ In the folder %APPDATA%\OASIS Hub:
   name of the program that opened the Hub. It does not store what you type or paste, keys, or your Windows user
   name.
 These files never leave your computer. Deleting the folder deletes everything.
+The Save button of the log, in the Performance tab of the settings, puts the logs of the Hub and of the apps in a
+single file on your Desktop, OASIS-Hub-log.txt, so you can send it to whoever is helping you. What the log of each
+app stores is in section 4. In that file, your Windows user folder appears without your name. The Hub does not send
+the file to anyone, and it is yours to delete.
 
 3. WHAT THE HUB READS WHILE RUNNING
 - From SteamVR: the position of the headset and controllers, the buttons, the batteries and whether the open
